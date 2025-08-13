@@ -1,0 +1,85 @@
+.parent{
+    background-color: whitesmoke;
+    width: 85%;
+    margin: 50px auto;
+}
+.first-child{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.first{
+    width: 30%;
+}
+.first h1{
+    font-size: 40px;
+    width: 60%;
+    color:  hsl(300, 43%, 22%);
+}
+.second{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.same{
+    display: flex;
+    gap: 15px;
+    padding: 12px;
+    border-radius: 10px;
+    background-color:  hsl(300, 17%, 90%);
+}
+.content span{
+    color:  hsl(300, 67%, 8%);
+    font-weight: 800;
+}
+#first{
+    position: relative;
+    right: 40px;
+}
+#third{
+    position: relative;
+    left: 40px;
+}
+.second-child{
+    display: flex;
+    gap: 30px;
+    margin: 100px auto;
+
+}
+.testimonials{
+    background-color:hsl(300, 43%, 22%) ;
+    color: white;
+    padding: 30px;
+    border-radius: 10px;
+}
+.testimonials p{
+    width: 90%;
+}
+.profile{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.image-pro{
+width: 12%;
+}
+.image-pro img{
+    width: 100%;
+    border-radius: 50%;
+}
+.bio{
+    display: flex;
+    flex-direction: column;
+}
+.verified{
+    color: hsl(333, 80%, 67%);
+}
+#colton{
+    position: relative;
+    bottom: 20px;
+}
+
+#anne{
+    position: relative;
+    top: 20px;
+}
